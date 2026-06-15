@@ -1,0 +1,27 @@
+# Archivos y carpetas privadas
+app_private/
+*.env
+
+# Archivos temporales o de prueba
+Thrash/
+test.php
+
+# Archivos subidos por usuarios
+uploads/
+
+# Archivos grandes de datos (ej. geojson)
+geojson/
+
+# Logs y cachés
+*.log
+*.cache
+*.tmp
+
+# Configuración local
+.DS_Store
+Thumbs.db
+node_modules/
+vendor/
+
+# Archivos de compilación o dependencias
+storage/
